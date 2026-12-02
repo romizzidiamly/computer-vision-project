@@ -16,7 +16,7 @@ Repositori ini menyajikan implementasi dan evaluasi komprehensif estimasi kecepa
    - **View 1 (`ForeSpeed Lorex Cam 2`)**: sudut menyerong tinggi sisi kiri jalan (`1920×1080 @ 30 FPS`, 8 video ber-sensor Laser + GPS).
    - **View 2 (`ForeSpeed Kasa Cam 1`)**: sudut melintang tegak lurus samping jalan dengan koreksi distorsi lensa radial (`1920×1080 @ 15 FPS`, 6 video ber-sensor Laser + GPS).
    - **View 3 (`VS13 GoPro Hero5`)**: sudut rendah sejajar mata di tepi jalan raya lurus dengan **lintasan sangat panjang (29–64 meter, durasi lacak hingga 4,9 detik / 148 frame per kendaraan)** pada rentang kecepatan **30–81 km/jam** (`1920×1080 @ 30 FPS`, 6 video ber-acuan *Cruise Control* & sensor optik).
-   - **View 4 (`ForeSpeed Eufy Cam 1 2K`)**: sudut trotoar sisi kanan beresolusi 2K menghadap koridor panjang ke arah persimpangan (`2304×1296 @ 15 FPS`, 8 video ber-sensor Laser + GPS), dikalibrasi pada segiempat 2 lajur × 2 petak beton (7,315 m × 8,484 m) dari ukuran lapangan Gambar 2b paper ForeSpeed.
+   - **View 4 (`ForeSpeed Eufy Cam 1 2K`)**: sudut trotoar sisi kanan beresolusi 2K menghadap koridor panjang ke arah persimpangan (`2304×1296 @ 15 FPS`, 8 video ber-sensor Laser + GPS), dikalibrasi pada segiempat 2 lajur × 3 petak beton (7,315 m × 12,726 m) dari ukuran lapangan Gambar 2b paper ForeSpeed.
    - **View 5 (`UTFPR Gantry subset01`)**: sudut tampak atas tinggi (*overhead gantry*) tiga lajur jalan arteri dalam aliran kontinu ~960 frame (`1920×1080 @ 30,15 FPS`, 16 kendaraan terukur ber-sensor *Inductive Loop* Radar).
 
 3. **Bagian B — Analisis Operasional pada Tiga Sudut Pandang Jalan Raya di Indonesia & Kategorisasi Spesifik Jenis Kendaraan**
